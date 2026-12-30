@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#07101f"/><stop offset="0.6" stop-color="#0c1d3d"/><stop offset="1" stop-color="#123a73"/>
+</linearGradient></defs>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<path d="M -50 269 C 320 205, 576 333, 896 243 S 1330 307, 1360 269" fill="none" stroke="#9cc4ff" stroke-opacity="0.23" stroke-width="1.6"/>
+<path d="M -50 304 C 320 232, 576 376, 896 275 S 1330 347, 1360 304" fill="none" stroke="#9cc4ff" stroke-opacity="0.20" stroke-width="2.0"/>
+<path d="M -50 339 C 320 260, 576 419, 896 307 S 1330 387, 1360 339" fill="none" stroke="#9cc4ff" stroke-opacity="0.17" stroke-width="2.4"/>
+<path d="M -50 374 C 320 287, 576 461, 896 340 S 1330 427, 1360 374" fill="none" stroke="#9cc4ff" stroke-opacity="0.15" stroke-width="2.8"/>
+<path d="M -50 410 C 320 315, 576 504, 896 372 S 1330 466, 1360 410" fill="none" stroke="#9cc4ff" stroke-opacity="0.12" stroke-width="3.2"/>
+<path d="M -50 445 C 320 342, 576 547, 896 404 S 1330 506, 1360 445" fill="none" stroke="#9cc4ff" stroke-opacity="0.10" stroke-width="3.6"/>
+<path d="M -50 480 C 320 370, 576 590, 896 436 S 1330 546, 1360 480" fill="none" stroke="#9cc4ff" stroke-opacity="0.08" stroke-width="4.0"/>
+<rect x="1000" y="215" width="115" height="16" rx="8" fill="#9cc4ff" fill-opacity="0.45"/>
+<rect x="1017" y="268" width="130" height="16" rx="8" fill="#9cc4ff" fill-opacity="0.45"/>
+<rect x="1034" y="321" width="108" height="16" rx="8" fill="#9cc4ff" fill-opacity="0.45"/>
+<rect x="1050" y="373" width="125" height="16" rx="8" fill="#ffffff" fill-opacity="1"/>
+<path d="M 1034 381 L 1007 366 L 1007 397 Z" fill="#3d8bff"/>
+<text x="80" y="280" font-family="Noto Sans" font-weight="700" font-size="78" fill="#ffffff">ffxiii-ps3-purist</text>
+<text x="83" y="338" font-family="Noto Sans" font-size="34" fill="#c3d3ea">Final Fantasy XIII on Linux the PS3 way</text>
+<rect x="80" y="402" width="222" height="46" rx="23" fill="#ffffff" fill-opacity="0.07" stroke="#9cc4ff" stroke-opacity="0.35"/>
+<text x="191" y="432" font-family="Noto Sans" font-size="24" fill="#d6e2f5" text-anchor="middle">720p at 30 FPS</text>
+<rect x="321" y="402" width="222" height="46" rx="23" fill="#ffffff" fill-opacity="0.07" stroke="#9cc4ff" stroke-opacity="0.35"/>
+<text x="432" y="432" font-family="Noto Sans" font-size="24" fill="#d6e2f5" text-anchor="middle">PS3 start logo</text>
+<rect x="562" y="402" width="208" height="46" rx="23" fill="#ffffff" fill-opacity="0.07" stroke="#9cc4ff" stroke-opacity="0.35"/>
+<text x="666" y="432" font-family="Noto Sans" font-size="24" fill="#d6e2f5" text-anchor="middle">Quit Game row</text>
+<rect x="789" y="402" width="181" height="46" rx="23" fill="#ffffff" fill-opacity="0.07" stroke="#9cc4ff" stroke-opacity="0.35"/>
+<text x="880" y="432" font-family="Noto Sans" font-size="24" fill="#d6e2f5" text-anchor="middle">No launcher</text>
+</svg>

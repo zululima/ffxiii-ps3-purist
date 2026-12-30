@@ -1,0 +1,7 @@
+LIBRARY kernel32.dll
+EXPORTS
+GetModuleHandleA@4
+VirtualProtect@16
+DisableThreadLibraryCalls@4
+FlushInstructionCache@12
+GetCurrentProcess@0
