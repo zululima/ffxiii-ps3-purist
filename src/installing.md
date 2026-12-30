@@ -125,8 +125,8 @@ loads the add-on, so the add-on needs both.
 
 Tested on Arch Linux with KDE Plasma 6.8.4 on Wayland and Proton Experimental, at 1280x720, 30 FPS
 and 120 Hz, where the logo stood for 2.67 and 2.62 seconds in two starts from Steam. The QUIT GAME
-row was tried with a keyboard, in starts outside Steam. Other sizes, frame rates and Windows have
-not been tried.
+row was tried with a keyboard in a start from Steam, not with a controller. Other sizes, frame rates
+and Windows have not been tried.
 
 ## Removing it
 
