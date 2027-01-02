@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Draws the repository's link card (1280x640) and README banner (1280x400) as SVG, then renders
-// each to PNG: cargo run --release --bin make-images -- <folder>, run in src/assets.
+// Draws the repository's link card (1280x640) as SVG, then renders it to PNG:
+// cargo run --release --bin make-images -- <folder>, run in src/assets.
 use render::{FONT, Renderer};
 use std::{env, error::Error, fs, path::Path};
 
@@ -124,25 +124,10 @@ fn main() -> Result<(), Box<dyn Error>> {
         menu: (1000.0, 215.0, 1.2),
         lines: &["Final Fantasy XIII on Linux the PS3 way"],
     };
-    let banner = Card {
-        h: 400.0,
-        title_size: 64.0,
-        sub_size: 27.0,
-        chip_size: 21.0,
-        tx: 70.0,
-        ty: 165.0,
-        menu: (1010.0, 125.0, 1.05),
-        lines: &["Final Fantasy XIII on Linux the PS3 way"],
-    };
-    for (name, svg, zoom) in [
-        ("social-preview", card(&social), 1.0),
-        ("readme-banner", card(&banner), 2.0),
-    ] {
-        let out = Path::new(&out);
-        fs::write(out.join(format!("{name}.svg")), &svg)?;
-        renderer
-            .render(&svg, zoom)
-            .save_png(out.join(format!("{name}.png")))?;
-    }
+    let (out, svg) = (Path::new(&out), card(&social));
+    fs::write(out.join("social-preview.svg"), &svg)?;
+    renderer
+        .render(&svg, 1.0)
+        .save_png(out.join("social-preview.png"))?;
     Ok(())
 }
